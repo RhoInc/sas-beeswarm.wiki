@@ -2,13 +2,9 @@ In this example we will produce a horizontally-oriented log-scale beeswarm plot 
 
 ![sas-beeswarm horizontal log-scale overlay](https://github.com/RhoInc/sas-beeswarm/blob/master/img/wo1.png)
 
-The target image is 8in wide and 4in tall. These dimensions work well for landscape pages. Producing a beeswarm plot with custom dimensions such as these requires a small amount of experimentation.
+The target image is 8in wide and 4in tall. These dimensions work well for landscape pages. 
 
-- The default SGPLOT image size will fit 60 markers vertically and 80 markers horizontally. Experiment to determine how many markers will fit along the grouping axis (G) and the response axis (R) for your particular non-default dimensions (in this case, 8in by 4in).
-- Extreme precision is not required; approximately correct values will produce a respectable graph.
-- In your call to the beeswarm macro, specify `gmarkers=G` and `rmarkers=R`.
-
-Through experimentation it was determined that 100 markers would fit along the 8in response axis and 45 markers would fit along the 4in grouping axis. This leads us to specify `rmarkers=100` and `gmarkers=45` in our call to the macro.
+Through experimentation (similar to what was done for the [Paneled Plots](https://github.com/RhoInc/sas-beeswarm/wiki/Paneled%20Plots)) it was determined that 100 markers would fit along the 8in response axis and 45 markers would fit along the 4in grouping axis. This leads us to specify `rmarkers=100` and `gmarkers=45` in our call to the macro.
 
 ```
 *------------------------------------------------------------;
