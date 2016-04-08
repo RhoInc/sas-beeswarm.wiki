@@ -31,7 +31,8 @@ run;
 
 
 *--- Because the response values will be plotted on a log scale, ;
-*--- we must pass a logged version to the macro.
+*--- we must pass a logged version of the response variable to ;
+*--- the macro.
 
 data log10dummy;
    set dummy;
@@ -44,7 +45,7 @@ run;
    ,grpvar=trt
    ,rmarkers=100
    ,gmarkers=45
-   );3
+   );
 
 
 *------------------------------------------------------------;
@@ -58,8 +59,12 @@ proc means data=log10dummy noprint;
 run;
 
 data plotdata;
-   set beeswarm (in=beeswarm) log10means (in=means);
-   if beeswarm then output;
+   set 
+      beeswarm (in=beeswarm) 
+      log10means (in=means)
+      ;
+   if beeswarm then 
+      output;
    if means then do;
       mean = 10**log10mean;
       trt_bee = trt - 0.3;
@@ -74,7 +79,7 @@ run;
 *------------------------- plot it --------------------------;
 *------------------------------------------------------------;
 
-ods graphics / width=8in height=4in;4
+ods graphics / width=8in height=4in;
 
 proc sgplot data=plotdata noautolegend;
    *--- series for the mean bar ---;
