@@ -47,4 +47,6 @@ proc sgplot data=beeswarm;
 run;
 ```
 
+The resulting plot will look like this!
+
 ![sas-beeswarm getting started](https://github.com/RhoInc/sas-beeswarm/blob/master/img/gs1.png)
