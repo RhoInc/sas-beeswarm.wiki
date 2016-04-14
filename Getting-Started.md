@@ -18,7 +18,7 @@ data dummy;
 run;
 ```
 
-Producing a beeswarm plot is SAS is a two-step process.
+Producing a beeswarm plot in SAS is a two-step process.
 
 1. Use the %beeswarm macro to add a new variable to your dataset.
 2. Use this new variable as the X= option in a SCATTER statement.
