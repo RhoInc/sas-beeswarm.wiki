@@ -2,7 +2,7 @@ In this example, we produce a paneled beeswarm plot.
 
 ![sas-beeswarm paneled](https://github.com/RhoInc/sas-beeswarm/blob/master/img/pp1.png)
 
-Prior to calling the macro, first determine the appropriate values for optional parameters `rmarkers=` (i.e., how many markers will fit along the response axis?) and `gmarkers=` (i.e., how many markers will fit along the grouping axis?). By default, the macro assumes values of 60 and 80. These values work fine for default-sized SGPLOT output (640px by 480px). However, for SGPANEL, the appropriate values are quite different.
+Prior to calling the macro, first determine the appropriate values for optional parameters `rmarkers=` (i.e., how many markers will fit along the response axis?) and `gmarkers=` (i.e., how many markers will fit along the grouping axis?). By default, the macro assumes the values of 60 and 80. These values work fine for default-sized SGPLOT output (640px by 480px). However, for SGPANEL, the appropriate values are quite different.
 
 ```
 *------------------------------------------------------------;
