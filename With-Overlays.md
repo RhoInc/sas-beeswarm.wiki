@@ -1,10 +1,10 @@
-In this example we will produce a horizontally-oriented log-scale beeswarm plot with a geometric mean overlay.
+In this example, we will produce a horizontally-oriented log-scale beeswarm plot with a geometric mean overlay.
 
 ![sas-beeswarm horizontal log-scale overlay](https://github.com/RhoInc/sas-beeswarm/blob/master/img/wo1.png)
 
 The target image is 8in wide and 4in tall. These dimensions work well for landscape pages. 
 
-Through experimentation (similar to what was done for the [Paneled Plots](https://github.com/RhoInc/sas-beeswarm/wiki/Paneled%20Plots)) it was determined that 100 markers would fit along the 8in response axis and 45 markers would fit along the 4in grouping axis. This leads us to specify `rmarkers=100` and `gmarkers=45` in our call to the macro.
+Through experimentation (similar to what was done for the [Paneled Plots](https://github.com/RhoInc/sas-beeswarm/wiki/Paneled%20Plots)), it was determined that 100 markers would fit along the 8in response axis and 45 markers would fit along the 4in grouping axis. This leads us to specify `rmarkers=100` and `gmarkers=45` in our call to the macro.
 
 ```
 *------------------------------------------------------------;
