@@ -1,8 +1,8 @@
-In this example we produce a paneled beeswarm plot. 
+In this example, we produce a paneled beeswarm plot. 
 
 ![sas-beeswarm paneled](https://github.com/RhoInc/sas-beeswarm/blob/master/img/pp1.png)
 
-Prior to calling the macro, first determine appropriate values for optional parameters `rmarkers=` (i.e., how many markers will fit along the response axis) and `gmarkers=` (i.e., how many markers will fit along the grouping axis). By default the macro assumes values of 60 and 80. These values work fine for default-sized SGPLOT output (640px by 480px). However, for SGPANEL, the appropriate values are quite different.
+Prior to calling the macro, first determine appropriate values for optional parameters `rmarkers=` (i.e., how many markers will fit along the response axis?) and `gmarkers=` (i.e., how many markers will fit along the grouping axis?). By default, the macro assumes values of 60 and 80. These values work fine for default-sized SGPLOT output (640px by 480px). However, for SGPANEL, the appropriate values are quite different.
 
 ```
 *------------------------------------------------------------;
@@ -31,7 +31,7 @@ run;
 
 The values 75 and 35 are arrived at through experimentation. Expect to have to test several values before getting a good fit.
 
-The values for `rmarkers=` and `gmarkers=` now in hand, producing a paneled beeswarm plot is essentially a 3-step process.
+With the values for `rmarkers=` and `gmarkers=` now in hand, producing a paneled beeswarm plot is essentially a 3-step process.
 
 1. Split the original dataset into smaller panel-specific datasets.
 2. Pass the panel-specific datasets to the macro one at a time.
