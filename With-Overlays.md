@@ -32,7 +32,7 @@ run;
 
 *--- Because the response values will be plotted on a log scale, ;
 *--- we must pass a logged version of the response variable to ;
-*--- the macro.
+*--- the macro. ;
 
 data log10dummy;
    set dummy;
