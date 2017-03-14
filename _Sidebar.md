@@ -2,7 +2,7 @@
 
 [Getting Started](https://github.com/RhoInc/sas-beeswarm/wiki/Getting-Started)
 
-[Paneled Plots](Paneled Plots)
+[Paneled Plots](https://github.com/RhoInc/sas-beeswarm/wiki/Paneled-Plots)
 
 [With Overlays](With Overlays)
 
