@@ -4,5 +4,5 @@
 
 [Paneled Plots](https://github.com/RhoInc/sas-beeswarm/wiki/Paneled-Plots)
 
-[With Overlays](With Overlays)
+[With Overlays](https://github.com/RhoInc/sas-beeswarm/wiki/With-Overlays)
 
