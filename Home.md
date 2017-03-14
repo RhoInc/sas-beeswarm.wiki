@@ -12,4 +12,4 @@ The **beeswarm plot** uses a computational algorithm to move data points the min
 
 ![sas-beeswarm beeswarm plot](https://github.com/RhoInc/sas-beeswarm/blob/master/img/BeeswarmPlot.png)
 
-See the [Getting Started](Getting Started) page for an illustration of how to use the macro.
+See the [Getting Started](https://github.com/RhoInc/sas-beeswarm/wiki/Getting-Started) page for an illustration of how to use the macro.
