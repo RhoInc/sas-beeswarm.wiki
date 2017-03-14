@@ -1,6 +1,6 @@
 [**Home**](Home)
 
-[Getting Started](Getting Started)
+[Getting Started](https://github.com/RhoInc/sas-beeswarm/wiki/Getting-Started)
 
 [Paneled Plots](Paneled Plots)
 
